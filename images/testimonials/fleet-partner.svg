@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E252E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="skinGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C68B59"/>
+      <stop offset="100%" stop-color="#A86F3E"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" rx="150" fill="url(#bgGrad4)"/>
+  <circle cx="150" cy="150" r="146" fill="none" stroke="#D9272E" stroke-width="4" stroke-opacity="0.4"/>
+  <!-- Fleet logistics route graphic -->
+  <circle cx="80" cy="180" r="4" fill="#38BDF8"/>
+  <circle cx="220" cy="180" r="4" fill="#D9272E"/>
+  <line x1="84" y1="180" x2="216" y2="180" stroke="#475569" stroke-width="2" stroke-dasharray="4,4"/>
+  <!-- Crisp Formal Shirt & Red Tie -->
+  <path d="M60 300 C60 235 95 210 150 210 C205 210 240 235 240 300 Z" fill="url(#shirtGrad4)"/>
+  <!-- Dark Vest / Tie -->
+  <polygon points="150,225 138,208 162,208" fill="#1E293B"/>
+  <polygon points="150,275 142,225 158,225" fill="#D9272E"/>
+  <!-- Neck -->
+  <rect x="138" y="170" width="24" height="45" rx="10" fill="url(#skinGrad4)"/>
+  <!-- Head -->
+  <ellipse cx="150" cy="136" rx="42" ry="50" fill="url(#skinGrad4)"/>
+  <!-- Hair & Neat Beard Trim -->
+  <path d="M106 130 C106 82 130 72 150 72 C170 72 194 82 194 130 C185 96 170 86 150 86 C130 86 115 96 106 130 Z" fill="#1C1917"/>
+  <path d="M125 160 C135 178 165 178 175 160 C170 172 160 180 150 180 C140 180 130 172 125 160 Z" fill="#1C1917" opacity="0.85"/>
+  <!-- Logistics / Fleet Badge -->
+  <circle cx="230" cy="230" r="28" fill="#2563EB" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="230" y="237" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">SV</text>
+</svg>

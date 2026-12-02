@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#27272A"/>
+    </linearGradient>
+    <linearGradient id="suitGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3F3F46"/>
+      <stop offset="100%" stop-color="#27272A"/>
+    </linearGradient>
+    <linearGradient id="skinGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D2996E"/>
+      <stop offset="100%" stop-color="#BA7E52"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" rx="150" fill="url(#bgGrad3)"/>
+  <circle cx="150" cy="150" r="146" fill="none" stroke="#A1A1AA" stroke-width="4" stroke-opacity="0.3"/>
+  <!-- Commercial building grid lines -->
+  <line x1="80" y1="120" x2="80" y2="220" stroke="#3F3F46" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="220" y1="120" x2="220" y2="220" stroke="#3F3F46" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <!-- Corporate Suit -->
+  <path d="M60 300 C60 235 95 210 150 210 C205 210 240 235 240 300 Z" fill="url(#suitGrad3)"/>
+  <!-- Shirt & Tie -->
+  <polygon points="150,230 132,210 168,210" fill="#FFFFFF"/>
+  <polygon points="150,270 144,225 156,225" fill="#1769AA"/>
+  <!-- Neck -->
+  <rect x="138" y="170" width="24" height="45" rx="10" fill="url(#skinGrad3)"/>
+  <!-- Head -->
+  <ellipse cx="150" cy="136" rx="42" ry="50" fill="url(#skinGrad3)"/>
+  <!-- Hair with silver touch -->
+  <path d="M106 130 C106 82 130 72 150 72 C170 72 194 82 194 130 C185 96 170 86 150 86 C130 86 115 96 106 130 Z" fill="#27272A"/>
+  <path d="M110 115 Q125 90 145 88" stroke="#71717A" stroke-width="2" fill="none"/>
+  <!-- Commercial Asset Badge -->
+  <circle cx="230" cy="230" r="28" fill="#1769AA" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="230" y="237" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">AS</text>
+</svg>

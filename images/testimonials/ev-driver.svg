@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="skinGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DEB887"/>
+      <stop offset="100%" stop-color="#C69C6D"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" rx="150" fill="url(#bgGrad2)"/>
+  <circle cx="150" cy="150" r="146" fill="none" stroke="#38BDF8" stroke-width="4" stroke-opacity="0.4"/>
+  <!-- EV silhouette hint in background -->
+  <path d="M40 220 Q150 160 260 220" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4,4" fill="none" opacity="0.3"/>
+  <!-- Shoulders & Polo Shirt -->
+  <path d="M65 300 C65 240 100 215 150 215 C200 215 235 240 235 300 Z" fill="url(#shirtGrad2)"/>
+  <!-- Polo Collar & Placket -->
+  <polygon points="150,235 130,215 170,215" fill="#0369A1"/>
+  <line x1="150" y1="235" x2="150" y2="260" stroke="#0284C7" stroke-width="2"/>
+  <!-- Neck -->
+  <rect x="138" y="172" width="24" height="45" rx="10" fill="url(#skinGrad2)"/>
+  <!-- Head -->
+  <ellipse cx="150" cy="138" rx="42" ry="50" fill="url(#skinGrad2)"/>
+  <!-- Hair -->
+  <path d="M108 132 C108 85 130 75 150 75 C170 75 192 85 192 132 C182 100 168 88 150 88 C132 88 118 100 108 132 Z" fill="#292524"/>
+  <!-- Confident Smile -->
+  <path d="M140 162 Q150 170 160 162" stroke="#78350F" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Verified EV Driver Badge -->
+  <circle cx="230" cy="230" r="28" fill="#10B981" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- Lightning bolt symbol -->
+  <polygon points="232,216 222,230 229,230 226,244 238,228 231,228" fill="#FFFFFF"/>
+</svg>

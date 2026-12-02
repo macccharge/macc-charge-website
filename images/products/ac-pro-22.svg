@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="wallbox-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#F5F7FA" />
+      <stop offset="100%" stop-color="#E4E7EB" />
+    </linearGradient>
+    <linearGradient id="inner-dark-core" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A2026" />
+      <stop offset="100%" stop-color="#0E1216" />
+    </linearGradient>
+    <linearGradient id="accent-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#247DB8" />
+      <stop offset="100%" stop-color="#00D2FF" />
+    </linearGradient>
+    <linearGradient id="accent-red" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E32636" />
+      <stop offset="100%" stop-color="#FF5B6B" />
+    </linearGradient>
+    <filter id="wallbox-shadow" x="-20%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="0" dy="28" stdDeviation="24" flood-color="#141920" flood-opacity="0.14" />
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#141920" flood-opacity="0.08" />
+    </filter>
+    <filter id="halo-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Ambient Ground Shadow -->
+  <ellipse cx="300" cy="650" rx="190" ry="20" fill="#000000" opacity="0.12" />
+
+  <!-- Heavy Coiled Cable Hanging Below -->
+  <g stroke-linecap="round" fill="none">
+    <!-- Back loops of coiled cable -->
+    <path d="M250 360 C210 430 210 520 280 570 C340 610 390 570 395 500 C400 420 340 370 330 360" stroke="#12161A" stroke-width="22" opacity="0.9" />
+    <path d="M260 365 C225 430 225 510 285 558 C335 595 378 560 382 495 C386 425 335 375 325 365" stroke="#222A32" stroke-width="12" />
+
+    <!-- Forward loop -->
+    <path d="M240 370 C190 450 180 560 270 610 C360 660 420 580 415 480 C410 400 350 360 310 360" stroke="#0E1215" stroke-width="24" />
+    <path d="M240 370 C190 450 180 560 270 610 C360 660 420 580 415 480 C410 400 350 360 310 360" stroke="#1C242C" stroke-width="12" />
+
+    <!-- Connector Lead going to Gun -->
+    <path d="M200 520 C160 480 140 400 150 300" stroke="#12161A" stroke-width="20" />
+    <path d="M200 520 C160 480 140 400 150 300" stroke="#252F39" stroke-width="10" />
+  </g>
+
+  <!-- Main Wallbox Body with Drop Shadow (Minimalist Capsule Shape) -->
+  <g filter="url(#wallbox-shadow)">
+    <!-- Base Mounting Bracket plate -->
+    <rect x="235" y="80" width="130" height="280" rx="30" fill="#20262D" stroke="#333D48" stroke-width="1.5" />
+
+    <!-- Front Capsule Enclosure -->
+    <path d="M230 110 C230 75 260 55 300 55 C340 55 370 75 370 110 L370 300 C370 345 335 370 300 370 C265 370 230 345 230 300 Z" fill="url(#wallbox-body)" stroke="#D0D7DE" stroke-width="1.5" />
+
+    <!-- Bevel highlight along top/left edge -->
+    <path d="M232 110 C232 78 261 58 300 58 C320 58 335 63 348 72 C330 65 295 65 260 85 C236 100 232 120 232 160 L232 300 Z" fill="#FFFFFF" opacity="0.6" />
+
+    <!-- Sleek Center Dark Island / Driver Interface -->
+    <rect x="262" y="95" width="76" height="135" rx="38" fill="url(#inner-dark-core)" stroke="#2C3540" stroke-width="1.5" />
+
+    <!-- Glowing Interactive Halo Status Ring -->
+    <circle cx="300" cy="133" r="22" stroke="url(#accent-cyan)" stroke-width="4.5" fill="#0C1014" filter="url(#halo-glow)" />
+    <!-- Dynamic Pulsing Center Dot -->
+    <circle cx="300" cy="133" r="8" fill="url(#accent-cyan)" />
+
+    <!-- OLED Mini Telemetry Screen -->
+    <rect x="272" y="172" width="56" height="26" rx="4" fill="#06090B" stroke="#1B232C" stroke-width="1" />
+    <text x="300" y="184" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" fill="#00D2FF" font-weight="700">22 kW</text>
+    <text x="300" y="193" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="5" fill="#94A3B8">32A • 3-PHASE</text>
+
+    <!-- Brand Typography on Wallbox -->
+    <text x="300" y="260" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="900" font-size="12" fill="#182028" letter-spacing="2">MACC</text>
+    <text x="300" y="274" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="600" font-size="8.5" fill="#5A6675" letter-spacing="2.5">CHARGE</text>
+
+    <!-- RFID Sensor Icon -->
+    <g transform="translate(300, 298)">
+      <path d="M-6 -4 C-3 -1 -3 1 -6 4 M-2 -7 C3 -2 3 2 -2 7 M2 -10 C9 -4 9 4 2 10" stroke="#247DB8" stroke-width="1.5" stroke-linecap="round" fill="none" />
+      <text x="0" y="18" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="6" fill="#8C98A6" letter-spacing="1">RFID</text>
+    </g>
+
+    <!-- LED Status Edge Light Strip along bottom curve -->
+    <path d="M260 350 C280 358 320 358 340 350" stroke="url(#accent-cyan)" stroke-width="2.5" stroke-linecap="round" filter="url(#halo-glow)" fill="none" />
+  </g>
+
+  <!-- Left Holstered Type 2 / CCS2 Ergonomic Gun -->
+  <g transform="translate(115, 230)">
+    <!-- Gun Holster Clip -->
+    <rect x="25" y="20" width="16" height="50" rx="4" fill="#1C232A" stroke="#2E3944" stroke-width="1.5" />
+    <!-- Connector Body (Sleek Automotive Matte Charcoal & White) -->
+    <path d="M15 15 L50 25 L45 75 L18 80 Z" fill="#F4F6F8" stroke="#CFD6DE" stroke-width="1.5" />
+    <path d="M20 28 L42 34 L38 68 L18 64 Z" fill="#1A2027" />
+    <!-- Ergonomic Pistol Grip Handle -->
+    <path d="M35 75 Q42 120 18 140 Q0 150 -10 130 Q-15 105 10 80 Z" fill="#11161B" stroke="#26313C" stroke-width="1.5" />
+    <!-- Brand Accent Line on Handle -->
+    <path d="M28 85 Q34 110 16 125" stroke="#E32636" stroke-width="2.5" stroke-linecap="round" fill="none" />
+    <!-- Unlock Button on top -->
+    <rect x="22" y="12" width="16" height="6" rx="2" fill="#247DB8" />
+  </g>
+</svg>

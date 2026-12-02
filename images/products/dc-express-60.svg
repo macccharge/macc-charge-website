@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="dc60-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D353F" />
+      <stop offset="60%" stop-color="#1F252C" />
+      <stop offset="100%" stop-color="#14181E" />
+    </linearGradient>
+    <filter id="dc60-shadow" x="-10%" y="-5%" width="120%" height="115%">
+      <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#0B0F14" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <ellipse cx="300" cy="650" rx="180" ry="18" fill="#000000" opacity="0.15" />
+
+  <g filter="url(#dc60-shadow)">
+    <!-- Base -->
+    <rect x="200" y="615" width="200" height="26" rx="6" fill="#14181E" stroke="#28323C" stroke-width="1" />
+
+    <!-- Cabinet -->
+    <rect x="215" y="120" width="170" height="495" rx="14" fill="url(#dc60-body)" stroke="#384350" stroke-width="1.5" />
+
+    <!-- Front Inset Panel -->
+    <rect x="230" y="145" width="140" height="445" rx="8" fill="#101419" stroke="#222B36" stroke-width="1" />
+
+    <!-- Red Accent Top Bar -->
+    <rect x="242" y="156" width="116" height="4" rx="2" fill="#E32636" />
+
+    <!-- Brand -->
+    <text x="300" y="185" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="12" fill="#FFFFFF" letter-spacing="2">MACC <tspan font-weight="500" fill="#8E9AA7">CHARGE</tspan></text>
+    <text x="300" y="200" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#E32636" letter-spacing="1.5">EXPRESS 60 // 60 kW DC</text>
+
+    <!-- Screen -->
+    <rect x="242" y="215" width="116" height="82" rx="6" fill="#06090C" stroke="#1C242E" stroke-width="1.5" />
+    <g transform="translate(250, 227)">
+      <circle cx="5" cy="5" r="3" fill="#10B981" />
+      <text x="14" y="8" font-family="'JetBrains Mono', monospace" font-size="7" fill="#10B981">AVAILABLE</text>
+      <text x="90" y="8" font-family="'JetBrains Mono', monospace" font-size="7" fill="#64748B">60 kW</text>
+
+      <rect x="5" y="18" width="90" height="16" rx="3" fill="#18212C" />
+      <text x="50" y="29" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="8" fill="#FFFFFF">CCS2 DUAL</text>
+
+      <text x="5" y="47" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" fill="#94A3B8">30kW + 30kW Split</text>
+      <text x="5" y="58" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" fill="#94A3B8">Touch UI & RFID</text>
+    </g>
+
+    <!-- RFID -->
+    <rect x="255" y="310" width="90" height="24" rx="4" fill="#161B21" stroke="#27313D" stroke-width="1" />
+    <text x="300" y="325" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" fill="#64748B">NFC / RFID TAP</text>
+
+    <!-- Emergency Button -->
+    <circle cx="300" cy="355" r="11" fill="#E32636" stroke="#87131D" stroke-width="2" />
+    <text x="300" y="358" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="5.5" fill="#FFFFFF">STOP</text>
+
+    <!-- Louvres -->
+    <g stroke="#1A212A" stroke-width="1.8" stroke-linecap="round">
+      <line x1="250" y1="385" x2="350" y2="385" />
+      <line x1="250" y1="395" x2="350" y2="395" />
+      <line x1="250" y1="405" x2="350" y2="405" />
+      <line x1="250" y1="415" x2="350" y2="415" />
+    </g>
+
+    <!-- Cables -->
+    <rect x="185" y="260" width="24" height="90" rx="5" fill="#171C22" stroke="#2B3440" stroke-width="1" />
+    <path d="M180 350 Q150 430 165 520 Q175 600 200 615" stroke="#11151A" stroke-width="14" stroke-linecap="round" fill="none" />
+
+    <rect x="391" y="260" width="24" height="90" rx="5" fill="#171C22" stroke="#2B3440" stroke-width="1" />
+    <path d="M396 350 Q426 430 411 520 Q401 600 376 615" stroke="#11151A" stroke-width="14" stroke-linecap="round" fill="none" />
+  </g>
+</svg>

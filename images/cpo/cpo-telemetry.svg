@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cpo-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161B22" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <linearGradient id="chart-glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#247DB8" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#247DB8" stop-opacity="0.0" />
+    </linearGradient>
+    <filter id="cpo-pin-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect width="900" height="600" rx="16" fill="url(#cpo-bg)" stroke="#2D3748" stroke-width="2" />
+
+  <!-- Window Header / Titlebar -->
+  <rect x="0" y="0" width="900" height="48" rx="16" fill="#1A212A" />
+  <rect x="0" y="32" width="900" height="16" fill="#1A212A" />
+  <circle cx="28" cy="24" r="6" fill="#E32636" />
+  <circle cx="48" cy="24" r="6" fill="#F59E0B" />
+  <circle cx="68" cy="24" r="6" fill="#10B981" />
+
+  <text x="100" y="29" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12" fill="#FFFFFF">MACC CHARGE // CPO CLOUD COMMAND CENTER</text>
+  <rect x="740" y="14" width="135" height="22" rx="4" fill="#0E1318" stroke="#25303D" stroke-width="1" />
+  <circle cx="752" cy="25" r="3.5" fill="#10B981" />
+  <text x="762" y="29" font-family="'JetBrains Mono', monospace" font-size="9" fill="#10B981">OCPP 2.0.1 LIVE</text>
+
+  <!-- Left Sidebar / KPIs -->
+  <g transform="translate(24, 70)">
+    <!-- KPI 1 -->
+    <rect x="0" y="0" width="220" height="95" rx="10" fill="#13171F" stroke="#263140" stroke-width="1" />
+    <text x="16" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#8E9AA7">ACTIVE STATIONS</text>
+    <text x="16" y="65" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="30" fill="#FFFFFF">148 <tspan font-size="14" fill="#10B981" font-weight="700">+12%</tspan></text>
+    <text x="16" y="82" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#4AA8E8">● 99.8% Network Uptime</text>
+
+    <!-- KPI 2 -->
+    <rect x="0" y="110" width="220" height="95" rx="10" fill="#13171F" stroke="#263140" stroke-width="1" />
+    <text x="16" y="138" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#8E9AA7">DISPENSED TODAY</text>
+    <text x="16" y="175" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="28" fill="#FFFFFF">42.8 MWh</text>
+    <text x="16" y="192" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#E32636">Avg Speed: 142 kW</text>
+
+    <!-- KPI 3 -->
+    <rect x="0" y="220" width="220" height="95" rx="10" fill="#13171F" stroke="#263140" stroke-width="1" />
+    <text x="16" y="248" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#8E9AA7">HOST REVENUE GENERATED</text>
+    <text x="16" y="285" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="28" fill="#FFFFFF">₹ 18.4L</text>
+    <text x="16" y="302" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#10B981">Automated T+1 Settlement</text>
+
+    <!-- Fleet Status List -->
+    <rect x="0" y="330" width="220" height="170" rx="10" fill="#13171F" stroke="#263140" stroke-width="1" />
+    <text x="16" y="354" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11" fill="#FFFFFF">TOP CORRIDOR HUBS</text>
+    
+    <text x="16" y="380" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#CCD6E0">Jaipur-Delhi Expwy Hub 01</text>
+    <text x="195" y="380" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#10B981">98%</text>
+
+    <text x="16" y="410" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#CCD6E0">Gurugram Cyber Hub 240</text>
+    <text x="195" y="410" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#10B981">100%</text>
+
+    <text x="16" y="440" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#CCD6E0">Jaipur Marriott Destination</text>
+    <text x="195" y="440" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#10B981">96%</text>
+
+    <text x="16" y="470" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#CCD6E0">Mumbai-Pune Gateway DC</text>
+    <text x="195" y="470" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#10B981">99%</text>
+  </g>
+
+  <!-- Right Main Area: Interactive Network Map & Telemetry -->
+  <g transform="translate(265, 70)">
+    <!-- Map Box -->
+    <rect x="0" y="0" width="610" height="320" rx="12" fill="#10151C" stroke="#24303F" stroke-width="1" />
+    
+    <!-- Abstract Stylized Network Map Mesh -->
+    <path d="M40 80 Q180 40 320 90 T560 140 M80 220 Q240 160 380 240 T580 210 M180 50 L220 280 M350 70 L340 260 M460 100 L490 280" stroke="#1E2836" stroke-width="1.5" stroke-dasharray="4 4" fill="none" />
+
+    <!-- Station Pulse Nodes on Map -->
+    <!-- Node 1 (Jaipur) -->
+    <g transform="translate(180, 140)">
+      <circle cx="0" cy="0" r="18" fill="#247DB8" opacity="0.2" filter="url(#cpo-pin-glow)" />
+      <circle cx="0" cy="0" r="8" fill="#247DB8" />
+      <circle cx="0" cy="0" r="3.5" fill="#FFFFFF" />
+      <rect x="12" y="-18" width="110" height="28" rx="4" fill="#18212D" stroke="#2E3C4E" stroke-width="1" />
+      <text x="20" y="-6" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="8" fill="#FFFFFF">JAIPUR MEGA HUB</text>
+      <text x="20" y="4" font-family="'JetBrains Mono', monospace" font-size="7" fill="#10B981">4x 240kW • 8/8 IN USE</text>
+    </g>
+
+    <!-- Node 2 (Delhi NCR) -->
+    <g transform="translate(320, 80)">
+      <circle cx="0" cy="0" r="22" fill="#E32636" opacity="0.25" filter="url(#cpo-pin-glow)" />
+      <circle cx="0" cy="0" r="9" fill="#E32636" />
+      <circle cx="0" cy="0" r="4" fill="#FFFFFF" />
+      <rect x="14" y="-16" width="118" height="28" rx="4" fill="#18212D" stroke="#2E3C4E" stroke-width="1" />
+      <text x="22" y="-4" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="8" fill="#FFFFFF">DELHI-NCR EXPRESSWAY</text>
+      <text x="22" y="6" font-family="'JetBrains Mono', monospace" font-size="7" fill="#E32636">PEAK DEMAND: 960 kW</text>
+    </g>
+
+    <!-- Node 3 (Mumbai Hub) -->
+    <g transform="translate(240, 240)">
+      <circle cx="0" cy="0" r="14" fill="#247DB8" opacity="0.2" />
+      <circle cx="0" cy="0" r="6" fill="#247DB8" />
+      <circle cx="0" cy="0" r="2.5" fill="#FFFFFF" />
+      <text x="12" y="4" font-family="'JetBrains Mono', monospace" font-size="8" fill="#CCD6E0">MUMBAI WEST • 180kW</text>
+    </g>
+
+    <!-- Node 4 (Bengaluru Tech Park) -->
+    <g transform="translate(420, 220)">
+      <circle cx="0" cy="0" r="14" fill="#10B981" opacity="0.2" />
+      <circle cx="0" cy="0" r="6" fill="#10B981" />
+      <circle cx="0" cy="0" r="2.5" fill="#FFFFFF" />
+      <text x="12" y="4" font-family="'JetBrains Mono', monospace" font-size="8" fill="#CCD6E0">BENGALURU TECH • 120kW</text>
+    </g>
+
+    <!-- Realtime Throughput Chart below Map -->
+    <rect x="0" y="335" width="610" height="165" rx="12" fill="#10151C" stroke="#24303F" stroke-width="1" />
+    <text x="20" y="360" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11" fill="#FFFFFF">REALTIME NETWORK POWER LOAD (MW)</text>
+    <text x="590" y="360" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#247DB8">PEAK 14.6 MW</text>
+
+    <!-- Chart Line & Fill -->
+    <path d="M30 460 Q90 440 150 410 T270 380 T390 420 T480 370 T570 390 L570 480 L30 480 Z" fill="url(#chart-glow)" />
+    <path d="M30 460 Q90 440 150 410 T270 380 T390 420 T480 370 T570 390" stroke="#247DB8" stroke-width="2.5" fill="none" />
+    <line x1="30" y1="480" x2="570" y2="480" stroke="#1E2836" stroke-width="1" />
+
+    <!-- Time markers -->
+    <text x="30" y="495" font-family="'JetBrains Mono', monospace" font-size="8" fill="#64748B">00:00</text>
+    <text x="150" y="495" font-family="'JetBrains Mono', monospace" font-size="8" fill="#64748B">06:00</text>
+    <text x="270" y="495" font-family="'JetBrains Mono', monospace" font-size="8" fill="#64748B">12:00</text>
+    <text x="390" y="495" font-family="'JetBrains Mono', monospace" font-size="8" fill="#64748B">18:00</text>
+    <text x="540" y="495" font-family="'JetBrains Mono', monospace" font-size="8" fill="#64748B">NOW</text>
+  </g>
+</svg>

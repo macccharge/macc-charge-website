@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EV Charging Solutions & Turnkey Engineering | MACC CHARGE</title>
+  <meta name="description" content="Custom turnkey EV charging solutions for highway mega-hubs, hotels, commercial real estate, corporate parks, and fleet electrification depots across India.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css?v=12">
+  <style>
+    .solution-block {
+      padding: 6rem 0;
+      border-bottom: 1px solid var(--border-subtle);
+      background-color: #FFFFFF;
+    }
+    .solution-block:nth-child(even) {
+      background-color: var(--bg-dark); /* #F8FAFC */
+    }
+    .solution-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .solution-block:nth-child(even) .solution-row {
+      direction: rtl;
+    }
+    .solution-block:nth-child(even) .solution-row > * {
+      direction: ltr;
+    }
+    .solution-img-box {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      aspect-ratio: 4 / 3;
+      background: #FFFFFF;
+      border: 1px solid var(--border-card);
+      transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+    }
+    .solution-img-box:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+    .solution-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .features-checklist {
+      margin: 1.8rem 0 2.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .checklist-item {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+    .checklist-item svg {
+      width: 20px;
+      height: 20px;
+      fill: #059669;
+      flex-shrink: 0;
+    }
+    @media (max-width: 900px) {
+      .solution-row {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+      .solution-block:nth-child(even) .solution-row {
+        direction: ltr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header scrolled">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="MACC CHARGE Home">
+        <img src="images/macc-charge-3d-logo.png?v=2" alt="MACC CHARGE" class="brand-logo-img">
+      </a>
+
+      <nav class="nav-links-minimal" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link-minimal">Home</a>
+        <a href="products.html" class="nav-link-minimal">Products</a>
+        <a href="index.html#applications" class="nav-link-minimal">Applications</a>
+        <a href="index.html#services" class="nav-link-minimal">Services</a>
+        <a href="index.html#about-us" class="nav-link-minimal">About us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html#partnership-application" class="btn btn-primary btn-pill btn-sm" style="font-size: 0.85rem; padding: 0.5rem 1.25rem;">Partner With Us</a>
+        <button class="mobile-toggle" aria-label="Toggle Mobile Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-nav-drawer">
+    <a href="index.html" class="mobile-nav-link">Home</a>
+    <a href="products.html" class="mobile-nav-link">Products</a>
+    <a href="index.html#applications" class="mobile-nav-link">Applications</a>
+    <a href="index.html#services" class="mobile-nav-link">Services</a>
+    <a href="index.html#about-us" class="mobile-nav-link">About us</a>
+    <div style="margin-top: 2rem; display: flex; flex-direction: column; gap: 1rem;">
+      <a href="tel:+919116865393" class="btn btn-outline-dark" style="width: 100%;">Call: 9116865393</a>
+      <a href="index.html#partnership-application" class="btn btn-primary" style="width: 100%;">Partner With Us</a>
+    </div>
+  </div>
+
+  <!-- Subpage Hero (Pure White & Minimalist) -->
+  <section class="subpage-hero">
+    <div class="container">
+      <span class="section-label">SECTOR-SPECIFIC ELECTRIFICATION</span>
+      <h1 class="section-title">TURNKEY CHARGING SOLUTIONS</h1>
+      <p class="hero-subtitle">
+        Engineered for landowners, corporate developers, fleet operators, and hospitality leaders. Transform parking infrastructure into an asset yielding recurring revenue and measurable ESG value.
+      </p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="#commercial" class="btn btn-dark btn-pill">Explore Sectors</a>
+        <a href="contact.html" class="btn btn-outline-dark btn-pill">Schedule Site Feasibility</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sector 1: Commercial & Real Estate -->
+  <section class="solution-block" id="commercial">
+    <div class="container">
+      <div class="solution-row">
+        <div>
+          <span class="section-label">01 // CORPORATE REAL ESTATE</span>
+          <h2 class="section-title" style="margin-bottom: 1rem;">Malls, IT Parks &amp; Commercial Complexes</h2>
+          <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7;">
+            High-density workplaces and retail destinations require intelligent energy management and dual-purpose charging. MACC CHARGE integrates 60 kW – 120 kW fast DC top-ups alongside 22 kW smart AC employee wallboxes.
+          </p>
+          <div class="features-checklist">
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Dynamic Load Balancing (DLM) prevents building transformer overload</span>
+            </div>
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Integrated tenant RFID cards, mobile app QR payments, and guest passes</span>
+            </div>
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Full compliance with IGBC, LEED and municipal EV parking bylaws</span>
+            </div>
+          </div>
+          <a href="contact.html" class="btn btn-dark btn-pill">Consult for Commercial Real Estate</a>
+        </div>
+        <div class="solution-img-box">
+          <img src="images/solutions/macc-commercial-it-parks.jpg" alt="Malls, IT Parks & Commercial Complexes EV Charging Station" style="border-radius: 12px; width: 100%; object-fit: cover;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sector 2: Hospitality & Hotels -->
+  <section class="solution-block" id="hospitality">
+    <div class="container">
+      <div class="solution-row">
+        <div>
+          <span class="section-label">02 // LUXURY HOSPITALITY</span>
+          <h2 class="section-title" style="margin-bottom: 1rem;">Hotels, Resorts &amp; Highway Dining</h2>
+          <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7;">
+            EV drivers actively select hotels and restaurants that offer reliable on-site charging. Offering premium MACC CHARGE destination charging boosts guest dwell time, room bookings, and restaurant receipts.
+          </p>
+          <div class="features-checklist">
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Zero-Capex Revenue-Share models tailored for premium hospitality brands</span>
+            </div>
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Overnight AC 22kW charging + 30-min DC 60kW rapid diner top-ups</span>
+            </div>
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Listed automatically on Google Maps, PlugShare, and MACC Driver App</span>
+            </div>
+          </div>
+          <a href="contact.html" class="btn btn-blue btn-pill">Electrify Your Hotel / Resort</a>
+        </div>
+        <div class="solution-img-box">
+          <img src="images/solutions/macc-residential-hospitality.jpg?v=3" alt="Hospitality EV Charging" style="border-radius: 12px; width: 100%; object-fit: cover;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sector 3: Highway Mega Hubs -->
+  <section class="solution-block" id="highways">
+    <div class="container">
+      <div class="solution-row">
+        <div>
+          <span class="section-label">03 // NATIONAL HIGHWAYS</span>
+          <h2 class="section-title" style="margin-bottom: 1rem;">Expressway EV Super-Hubs</h2>
+          <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7;">
+            Long-distance intercity transit requires ultra-fast turnarounds. MACC CHARGE develops highway plazas equipped with 180 kW and 300 kW DC dispensers capable of adding 250+ km range in under 18 minutes.
+          </p>
+          <div class="features-checklist">
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Liquid-cooled dual CCS2 charging guns handling up to 500A continuously</span>
+            </div>
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Solar PV canopy integration with battery energy storage system (BESS)</span>
+            </div>
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Guaranteed 99.8% network uptime backed by 24/7 cloud NOC monitoring</span>
+            </div>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-pill">Deploy Highway Hub</a>
+        </div>
+        <div class="solution-img-box">
+          <img src="images/solutions/macc-highway-fuel-stations.jpg?v=3" alt="Expressway EV Super-Hubs" style="border-radius: 12px; width: 100%; object-fit: cover;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sector 4: Fleets & Logistics -->
+  <section class="solution-block" id="fleets">
+    <div class="container">
+      <div class="solution-row">
+        <div>
+          <span class="section-label">04 // FLEET TRANSIT</span>
+          <h2 class="section-title" style="margin-bottom: 1rem;">Commercial Fleets &amp; Logistics Yards</h2>
+          <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7;">
+            Transition delivery vans, electric buses, corporate cabs, and municipal transit with high-uptime depot infrastructure. Automated night-time trickle charging and rapid mid-shift top-ups maximize vehicle uptime.
+          </p>
+          <div class="features-checklist">
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Automated telematics integration with fleet management systems via API</span>
+            </div>
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Off-peak smart scheduling reduces commercial tariff electricity costs</span>
+            </div>
+            <div class="checklist-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Dedicated onsite maintenance and preventive 4-hour SLA support</span>
+            </div>
+          </div>
+          <a href="contact.html" class="btn btn-dark btn-pill">Fleet Electrification Assessment</a>
+        </div>
+        <div class="solution-img-box">
+          <img src="images/solutions/macc-fleet-logistics.jpg?v=3" alt="Fleet Depot Electrification">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ready to Charge Smarter Banner -->
+  <section class="ready-charge-banner">
+    <div class="container">
+      <h2 class="ready-title">Ready to charge<br>smarter?</h2>
+      <div>
+        <a href="https://wa.me/919116865393" target="_blank" rel="noopener" class="btn-call-macc"><span style="color: var(--color-red);">+91 91168</span><span style="color: var(--color-blue);">65393</span> <span style="color: #374151; font-size: 1.05rem; font-weight: 600;">(WhatsApp)</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <div style="font-family: var(--font-heading); font-size: 1.4rem; font-weight: 800; letter-spacing: 0.15em; margin-bottom: 1rem;">
+            <span style="color: var(--color-red);">MACC</span> <span style="color: var(--color-blue);">CHARGE</span>
+          </div>
+          <div class="footer-tagline">POWERING THE FUTURE OF ELECTRIC MOBILITY.</div>
+          <p class="footer-desc">End-to-end EV charging hardware, EPC installation, and turnkey CPO network management.</p>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Solutions</h4>
+          <ul class="footer-links-list">
+            <li><a href="#commercial" class="footer-link">Commercial Real Estate</a></li>
+            <li><a href="#hospitality" class="footer-link">Hotels &amp; Resorts</a></li>
+            <li><a href="#highways" class="footer-link">Highway Corridors</a></li>
+            <li><a href="#fleets" class="footer-link">Fleet Electrification</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="products.html" class="footer-link">Products</a></li>
+            <li><a href="index.html#applications" class="footer-link">Applications</a></li>
+            <li><a href="index.html#services" class="footer-link">Services</a></li>
+            <li><a href="index.html#about-us" class="footer-link">About us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Direct Contact</h4>
+          <div class="footer-contact-item">
+            <a href="tel:+919116865393" style="color: #111827; font-weight: 700;">+91 9116865393</a>
+          </div>
+          <div class="footer-contact-item">
+            <span style="color: #4B5563;">Rajsamand, Rajasthan</span>
+          </div>
+          <div class="footer-follow-us">
+            <div class="footer-follow-label">FOLLOW US</div>
+            <a href="https://wa.me/919116865393" target="_blank" rel="noopener noreferrer" class="footer-wa-social-btn" aria-label="Chat with MACC Charge on WhatsApp">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.002 3C8.832 3 3 8.832 3 16c0 2.53.726 4.988 2.096 7.11L3.73 28.11l5.158-1.35A12.93 12.93 0 0016.002 29C23.17 29 29 23.17 29 16S23.17 3 16.002 3zm0 23.62c-2.164 0-4.286-.58-6.136-1.678l-.44-.26-3.06.802.818-2.984-.286-.456A10.56 10.56 0 015.38 16c0-5.856 4.764-10.62 10.622-10.62 2.838 0 5.506 1.106 7.51 3.112a10.556 10.556 0 013.108 7.508c0 5.858-4.762 10.62-10.618 10.62zm5.826-7.954c-.32-.16-1.89-.932-2.182-1.038-.292-.106-.504-.16-.718.16-.212.318-.824 1.038-1.01 1.252-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.492.14-.65.144-.144.32-.372.478-.558.16-.186.212-.318.32-.532.106-.212.054-.398-.026-.558-.08-.16-.718-1.73-.984-2.368-.26-.622-.522-.538-.718-.548l-.612-.01c-.212 0-.558.08-.85.398-.292.32-1.116 1.09-1.116 2.66 0 1.568 1.142 3.084 1.302 3.296.16.212 2.248 3.432 5.446 4.812.762.328 1.356.524 1.818.672.764.242 1.46.208 2.01.126.612-.092 1.89-.772 2.156-1.518.266-.744.266-1.382.186-1.516-.08-.134-.292-.214-.612-.374z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom-bar">
+        <div>&copy; 2026 MACC Charge</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive WhatsApp Support Chat Widget -->
+  <div class="wa-chat-widget" id="waChatWidget">
+    <div class="wa-chat-popup" id="waChatPopup" role="dialog" aria-label="MACC Charge WhatsApp Support">
+      <div class="wa-chat-header">
+        <div class="wa-chat-header-left">
+          <div class="wa-chat-avatar">
+            <span class="wa-chat-avatar-badge">MC</span>
+            <span class="wa-chat-online-dot"></span>
+          </div>
+          <div>
+            <div class="wa-chat-title">MACC Charge Support</div>
+            <div class="wa-chat-subtitle">Typically replies within minutes</div>
+          </div>
+        </div>
+        <button type="button" class="wa-chat-close" id="waChatClose" aria-label="Close WhatsApp chat">&times;</button>
+      </div>
+      <div class="wa-chat-body">
+        <div class="wa-chat-bubble">
+          <span class="wa-chat-bubble-sender">MACC Charge Support</span>
+          Hi there! 👋 How can we help you with MACC Charge EV chargers or franchise inquiries today?
+        </div>
+        <div class="wa-quick-replies">
+          <button type="button" class="wa-quick-chip" data-msg="Hi MACC Charge, I'd like to get a quote for your EV chargers.">Get Charger Quote</button>
+          <button type="button" class="wa-quick-chip" data-msg="Hi MACC Charge, I'm interested in a Partner / Franchise opportunity.">Partner / Franchise</button>
+          <button type="button" class="wa-quick-chip" data-msg="Hi MACC Charge, I need technical support.">Technical Support</button>
+        </div>
+      </div>
+      <form class="wa-chat-form" id="waChatForm">
+        <input type="text" class="wa-chat-input" id="waChatInput" placeholder="Type your message..." autocomplete="off" aria-label="Type your WhatsApp message">
+        <button type="submit" class="wa-chat-send" aria-label="Send message on WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+        </button>
+      </form>
+    </div>
+    <button type="button" class="wa-chat-trigger" id="waChatTrigger" aria-label="Open WhatsApp Support Chat" aria-expanded="false" aria-controls="waChatPopup">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.002 3C8.832 3 3 8.832 3 16c0 2.53.726 4.988 2.096 7.11L3.73 28.11l5.158-1.35A12.93 12.93 0 0016.002 29C23.17 29 29 23.17 29 16S23.17 3 16.002 3zm0 23.62c-2.164 0-4.286-.58-6.136-1.678l-.44-.26-3.06.802.818-2.984-.286-.456A10.56 10.56 0 015.38 16c0-5.856 4.764-10.62 10.622-10.62 2.838 0 5.506 1.106 7.51 3.112a10.556 10.556 0 013.108 7.508c0 5.858-4.762 10.62-10.618 10.62zm5.826-7.954c-.32-.16-1.89-.932-2.182-1.038-.292-.106-.504-.16-.718.16-.212.318-.824 1.038-1.01 1.252-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.492.14-.65.144-.144.32-.372.478-.558.16-.186.212-.318.32-.532.106-.212.054-.398-.026-.558-.08-.16-.718-1.73-.984-2.368-.26-.622-.522-.538-.718-.548l-.612-.01c-.212 0-.558.08-.85.398-.292.32-1.116 1.09-1.116 2.66 0 1.568 1.142 3.084 1.302 3.296.16.212 2.248 3.432 5.446 4.812.762.328 1.356.524 1.818.672.764.242 1.46.208 2.01.126.612-.092 1.89-.772 2.156-1.518.266-.744.266-1.382.186-1.516-.08-.134-.292-.214-.612-.374z"/></svg>
+    </button>
+  </div>
+
+  <script src="js/main.js?v=10"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="achome-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+    <linearGradient id="achome-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E32636" />
+      <stop offset="100%" stop-color="#247DB8" />
+    </linearGradient>
+    <filter id="achome-shadow" x="-20%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#141920" flood-opacity="0.12" />
+    </filter>
+  </defs>
+
+  <ellipse cx="300" cy="650" rx="170" ry="18" fill="#000000" opacity="0.1" />
+
+  <!-- Coiled Cable Underneath -->
+  <path d="M260 360 C210 430 210 540 280 580 C340 610 390 560 380 490 C370 420 330 370 320 360" stroke="#12161A" stroke-width="20" stroke-linecap="round" fill="none" />
+  <path d="M260 360 C210 430 210 540 280 580 C340 610 390 560 380 490 C370 420 330 370 320 360" stroke="#222A32" stroke-width="10" stroke-linecap="round" fill="none" />
+
+  <g filter="url(#achome-shadow)">
+    <!-- Base Plate -->
+    <rect x="235" y="90" width="130" height="260" rx="28" fill="#1E242B" stroke="#333D48" stroke-width="1.5" />
+
+    <!-- Pebble Enclosure -->
+    <path d="M235 115 C235 75 260 55 300 55 C340 55 365 75 365 115 L365 285 C365 330 335 355 300 355 C265 355 235 330 235 285 Z" fill="url(#achome-body)" stroke="#D8E0E8" stroke-width="1.5" />
+
+    <!-- Center Black Pill -->
+    <rect x="265" y="95" width="70" height="120" rx="35" fill="#11161B" stroke="#26303B" stroke-width="1.5" />
+
+    <!-- Minimalist Pulsing Ring -->
+    <circle cx="300" cy="130" r="18" stroke="url(#achome-accent)" stroke-width="3" fill="#0A0D10" />
+    <circle cx="300" cy="130" r="6" fill="#247DB8" />
+
+    <!-- OLED Specs -->
+    <rect x="275" y="165" width="50" height="22" rx="4" fill="#05080A" />
+    <text x="300" y="176" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" fill="#FFFFFF" font-weight="700">7.4 kW</text>
+    <text x="300" y="184" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="5" fill="#64748B">32A 1-PHASE</text>
+
+    <!-- Brand Typography -->
+    <text x="300" y="248" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="11" fill="#182028" letter-spacing="2">MACC <tspan font-weight="500" fill="#5A6675">CHARGE</tspan></text>
+    <text x="300" y="262" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="7.5" fill="#64748B" letter-spacing="1.5">HOME AC 7.4 // SMART RESIDENTIAL</text>
+
+    <!-- Wi-Fi & Bluetooth Icons -->
+    <path d="M292 284 C296 280 304 280 308 284 M295 287 C298 284 302 284 305 287 M298 290 A2 2 0 1 1 302 290" stroke="#247DB8" stroke-width="1.5" stroke-linecap="round" fill="none" />
+    <text x="300" y="304" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="6" fill="#8C98A6">WI-FI • BLE • APP</text>
+  </g>
+
+  <!-- Left Gun -->
+  <g transform="translate(130, 220)">
+    <rect x="25" y="20" width="14" height="46" rx="3" fill="#1C232A" stroke="#2E3944" stroke-width="1" />
+    <path d="M18 18 L46 26 L42 70 L20 74 Z" fill="#F4F6F8" stroke="#CFD6DE" stroke-width="1" />
+    <path d="M32 70 Q38 110 18 130 Q4 138 -6 122 Q-10 100 12 76 Z" fill="#11161B" stroke="#26313C" stroke-width="1" />
+    <circle cx="32" cy="30" r="4" fill="#E32636" />
+  </g>
+</svg>

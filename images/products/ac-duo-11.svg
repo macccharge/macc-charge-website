@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ac11-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#F3F5F7" />
+      <stop offset="100%" stop-color="#E2E5E9" />
+    </linearGradient>
+    <linearGradient id="ac11-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#247DB8" />
+      <stop offset="100%" stop-color="#00D2FF" />
+    </linearGradient>
+    <filter id="ac11-shadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#141920" flood-opacity="0.14" />
+    </filter>
+  </defs>
+
+  <ellipse cx="300" cy="650" rx="180" ry="18" fill="#000000" opacity="0.12" />
+
+  <!-- Dual Coiled Cables Hanging Underneath -->
+  <path d="M240 380 C190 460 190 560 270 600 C320 620 350 580 340 500" stroke="#12161A" stroke-width="18" stroke-linecap="round" fill="none" />
+  <path d="M360 380 C410 460 410 560 330 600 C280 620 250 580 260 500" stroke="#1C242C" stroke-width="14" stroke-linecap="round" fill="none" />
+
+  <g filter="url(#ac11-shadow)">
+    <!-- Mounting Bracket -->
+    <rect x="220" y="100" width="160" height="280" rx="24" fill="#20262D" stroke="#333D48" stroke-width="1.5" />
+
+    <!-- Main Dual Enclosure -->
+    <rect x="210" y="80" width="180" height="300" rx="20" fill="url(#ac11-body)" stroke="#CFD6DE" stroke-width="1.5" />
+
+    <!-- Center Display Cluster -->
+    <rect x="240" y="105" width="120" height="110" rx="16" fill="#13171C" stroke="#252D36" stroke-width="1.5" />
+
+    <!-- Glowing Dual Indicators -->
+    <circle cx="270" cy="135" r="14" stroke="url(#ac11-accent)" stroke-width="3" fill="#0C1014" />
+    <circle cx="270" cy="135" r="5" fill="#00D2FF" />
+
+    <circle cx="330" cy="135" r="14" stroke="url(#ac11-accent)" stroke-width="3" fill="#0C1014" />
+    <circle cx="330" cy="135" r="5" fill="#00D2FF" />
+
+    <!-- Screen Info -->
+    <text x="300" y="172" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="#00D2FF" font-weight="700">11 kW DUAL SOCKET</text>
+    <text x="300" y="184" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6" fill="#94A3B8">DYNAMIC LOAD BALANCING</text>
+    <text x="300" y="196" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="5.5" fill="#64748B">PORT A: IDLE • PORT B: IDLE</text>
+
+    <!-- Brand Typography -->
+    <text x="300" y="240" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="12" fill="#182028" letter-spacing="2">MACC <tspan font-weight="500" fill="#5A6675">CHARGE</tspan></text>
+    <text x="300" y="254" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="7.5" fill="#247DB8" letter-spacing="1.5">DUO AC 11 // FLEET &amp; COMMERCIAL</text>
+
+    <!-- Dual Socket Ports Outlets -->
+    <circle cx="255" cy="310" r="18" fill="#181E25" stroke="#323C48" stroke-width="1.5" />
+    <circle cx="255" cy="310" r="12" fill="#0C0F12" />
+    <text x="255" y="340" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" fill="#64748B">SOCKET 1</text>
+
+    <circle cx="345" cy="310" r="18" fill="#181E25" stroke="#323C48" stroke-width="1.5" />
+    <circle cx="345" cy="310" r="12" fill="#0C0F12" />
+    <text x="345" y="340" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" fill="#64748B">SOCKET 2</text>
+
+    <!-- RFID Sensor in Center -->
+    <rect x="282" y="298" width="36" height="24" rx="4" fill="#E8EDF2" stroke="#CFD6DF" stroke-width="1" />
+    <text x="300" y="313" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="6" fill="#247DB8" font-weight="700">RFID</text>
+  </g>
+</svg>

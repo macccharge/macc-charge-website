@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="dc240-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A3038" />
+      <stop offset="40%" stop-color="#1B2026" />
+      <stop offset="100%" stop-color="#111417" />
+    </linearGradient>
+    <linearGradient id="dc240-panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="10%" stop-color="#F1F3F5" />
+      <stop offset="100%" stop-color="#E2E6EA" />
+    </linearGradient>
+    <linearGradient id="accent-red" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E32636" />
+      <stop offset="100%" stop-color="#FF4D5E" />
+    </linearGradient>
+    <linearGradient id="accent-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#247DB8" />
+      <stop offset="100%" stop-color="#4AA8E8" />
+    </linearGradient>
+    <linearGradient id="screen-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E1318" />
+      <stop offset="100%" stop-color="#05080A" />
+    </linearGradient>
+    <filter id="glow-red" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="glow-blue" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="charger-shadow" x="-10%" y="-5%" width="120%" height="115%">
+      <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#0B0F14" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <!-- Ambient Shadow Base -->
+  <ellipse cx="300" cy="650" rx="210" ry="24" fill="#000000" opacity="0.15" />
+  <ellipse cx="300" cy="650" rx="150" ry="14" fill="#000000" opacity="0.25" />
+
+  <!-- Main Tower Enclosure with filter -->
+  <g filter="url(#charger-shadow)">
+    <!-- Base plinth -->
+    <rect x="170" y="605" width="260" height="35" rx="6" fill="#181D22" />
+    <rect x="180" y="600" width="240" height="8" rx="2" fill="#2E363E" />
+
+    <!-- Main Tower Body -->
+    <rect x="185" y="80" width="230" height="525" rx="18" fill="url(#dc240-body)" stroke="#38424D" stroke-width="1.5" />
+
+    <!-- Architectural Bevel / Left side shade -->
+    <path d="M185 98 C185 88 193 80 203 80 L220 80 L210 605 L185 605 Z" fill="#FFFFFF" opacity="0.04" />
+    <!-- Architectural Bevel / Right side shade -->
+    <path d="M395 80 L402 80 C412 80 415 88 415 98 L415 605 L390 605 Z" fill="#000000" opacity="0.3" />
+
+    <!-- Front Inset Center Panel (Crisp Tech Aesthetic) -->
+    <rect x="205" y="105" width="190" height="475" rx="12" fill="#13171C" stroke="#252D36" stroke-width="1" />
+
+    <!-- Top Crown Light Bar / Status Glow -->
+    <rect x="220" y="118" width="160" height="6" rx="3" fill="url(#accent-blue)" filter="url(#glow-blue)" />
+
+    <!-- Brand Header on Tower -->
+    <g transform="translate(300, 150)">
+      <!-- Mini brand node mark -->
+      <path d="M-40 -4 L-32 -10 L-26 -2 L-34 4 Z" fill="url(#accent-red)" />
+      <path d="M-33 5 L-25 -1 L-19 7 L-27 13 Z" fill="url(#accent-blue)" />
+      <text x="-12" y="4" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="900" font-size="14" fill="#FFFFFF" letter-spacing="2">MACC</text>
+      <text x="38" y="4" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="500" font-size="14" fill="#8E9AA7" letter-spacing="3">CHARGE</text>
+    </g>
+
+    <!-- Subtitle on Hardware -->
+    <text x="300" y="172" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#5F6D7E" letter-spacing="1.5">HYPER 240 // DUAL CCS2</text>
+
+    <!-- 10-inch Interactive Digital Screen Display -->
+    <rect x="222" y="190" width="156" height="110" rx="8" fill="url(#screen-grad)" stroke="#222B35" stroke-width="1.5" />
+    
+    <!-- Screen Content Simulation -->
+    <g transform="translate(230, 202)">
+      <circle cx="8" cy="8" r="4" fill="#10B981" />
+      <text x="18" y="12" font-family="'JetBrains Mono', monospace" font-size="8" fill="#10B981">STATION READY</text>
+      <text x="130" y="12" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="8" fill="#64748B">400V 3P</text>
+
+      <!-- Battery SoC visualization -->
+      <rect x="8" y="24" width="124" height="24" rx="4" fill="#1E293B" />
+      <rect x="10" y="26" width="94" height="20" rx="3" fill="url(#accent-blue)" />
+      <text x="70" y="40" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11" fill="#FFFFFF">240 kW PEAK</text>
+
+      <text x="8" y="62" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="8" fill="#94A3B8">DISPENSER A</text>
+      <text x="8" y="74" font-family="'JetBrains Mono', monospace" font-size="10" fill="#FFFFFF">120 kW • CCS2</text>
+      
+      <text x="80" y="62" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="8" fill="#94A3B8">DISPENSER B</text>
+      <text x="80" y="74" font-family="'JetBrains Mono', monospace" font-size="10" fill="#FFFFFF">120 kW • CCS2</text>
+
+      <!-- Screen bottom info bar -->
+      <line x1="8" y1="84" x2="132" y2="84" stroke="#1E293B" stroke-width="1" />
+      <text x="70" y="94" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="7.5" fill="#64748B">TAP RFID / SCAN APP TO INITIATE</text>
+    </g>
+
+    <!-- RFID / NFC Contactless Reader Area -->
+    <rect x="250" y="315" width="100" height="32" rx="6" fill="#181F26" stroke="#2B3642" stroke-width="1" />
+    <path d="M292 326 C296 329 296 333 292 336 M296 323 C302 328 302 338 296 340 M300 320 C308 326 308 342 300 344" stroke="#4AA8E8" stroke-width="1.8" stroke-linecap="round" fill="none" />
+    <text x="300" y="340" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" fill="#64748B" letter-spacing="1">RFID</text>
+
+    <!-- Emergency Stop Button -->
+    <circle cx="300" cy="378" r="15" fill="#E32636" stroke="#8A131D" stroke-width="2.5" filter="url(#glow-red)" />
+    <circle cx="300" cy="378" r="11" fill="#C51E2D" />
+    <text x="300" y="381" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="7" fill="#FFFFFF">STOP</text>
+
+    <!-- Cooling / Airflow Ventilation Louvres -->
+    <g stroke="#1E262F" stroke-width="2" stroke-linecap="round">
+      <line x1="235" y1="415" x2="365" y2="415" />
+      <line x1="235" y1="425" x2="365" y2="425" />
+      <line x1="235" y1="435" x2="365" y2="435" />
+      <line x1="235" y1="445" x2="365" y2="445" />
+      <line x1="235" y1="455" x2="365" y2="455" />
+      <line x1="235" y1="465" x2="365" y2="465" />
+      <line x1="235" y1="475" x2="365" y2="475" />
+    </g>
+
+    <!-- Dual Heavy Duty Heavy-Gauge Charging Holsters & Plugs -->
+    <!-- Left Gun Holster (Dispenser 1) -->
+    <rect x="145" y="240" width="34" height="120" rx="8" fill="#1C2128" stroke="#333D48" stroke-width="1.5" />
+    <rect x="135" y="260" width="28" height="60" rx="6" fill="#12161A" stroke="#252D35" stroke-width="1" />
+    <!-- Connector Handle -->
+    <path d="M125 270 Q110 290 125 330 L135 320" stroke="#0D1115" stroke-width="14" stroke-linecap="round" fill="none" />
+    <path d="M125 270 Q110 290 125 330 L135 320" stroke="#247DB8" stroke-width="3" stroke-linecap="round" fill="none" />
+    <!-- Heavy Duty Coiled Cable Left -->
+    <path d="M142 355 Q105 440 120 540 Q130 610 170 610" stroke="#12161B" stroke-width="18" stroke-linecap="round" fill="none" />
+    <path d="M142 355 Q105 440 120 540 Q130 610 170 610" stroke="#1E252D" stroke-width="10" stroke-linecap="round" fill="none" />
+
+    <!-- Right Gun Holster (Dispenser 2) -->
+    <rect x="421" y="240" width="34" height="120" rx="8" fill="#1C2128" stroke="#333D48" stroke-width="1.5" />
+    <rect x="437" y="260" width="28" height="60" rx="6" fill="#12161A" stroke="#252D35" stroke-width="1" />
+    <!-- Connector Handle -->
+    <path d="M475 270 Q490 290 475 330 L465 320" stroke="#0D1115" stroke-width="14" stroke-linecap="round" fill="none" />
+    <path d="M475 270 Q490 290 475 330 L465 320" stroke="#E32636" stroke-width="3" stroke-linecap="round" fill="none" />
+    <!-- Heavy Duty Coiled Cable Right -->
+    <path d="M458 355 Q495 440 480 540 Q470 610 430 610" stroke="#12161B" stroke-width="18" stroke-linecap="round" fill="none" />
+    <path d="M458 355 Q495 440 480 540 Q470 610 430 610" stroke="#1E252D" stroke-width="10" stroke-linecap="round" fill="none" />
+
+    <!-- Bottom Verification Badge -->
+    <rect x="235" y="525" width="130" height="26" rx="5" fill="#161B21" stroke="#242C36" stroke-width="1" />
+    <text x="300" y="542" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="8.5" fill="#A0AEC0">OCPP 2.0.1 • CE • ARAI</text>
+  </g>
+</svg>

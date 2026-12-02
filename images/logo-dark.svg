@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="100%" height="100%">
+  <defs>
+    <linearGradient id="logo-red-grad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3B4E" />
+      <stop offset="100%" stop-color="#E32636" />
+    </linearGradient>
+    <linearGradient id="logo-blue-grad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38A2EA" />
+      <stop offset="100%" stop-color="#247DB8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Geometric Bolt / Dual Power Node Emblem -->
+  <g transform="translate(10, 8)">
+    <path d="M18 4 L34 16 L28 26 L12 14 Z" fill="url(#logo-red-grad-dark)" />
+    <path d="M22 28 L38 40 L26 48 L10 36 Z" fill="url(#logo-blue-grad-dark)" />
+    <circle cx="22" cy="27" r="4.5" fill="#20252B" />
+    <circle cx="22" cy="27" r="2.5" fill="#FFFFFF" />
+  </g>
+
+  <!-- Typography -->
+  <!-- MACC -->
+  <text x="64" y="42" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-weight="900" font-size="28" fill="#20252B" letter-spacing="1.5">MACC</text>
+  <!-- CHARGE -->
+  <text x="162" y="42" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-weight="400" font-size="28" fill="#5A6675" letter-spacing="3.5">CHARGE</text>
+  
+  <circle cx="294" cy="28" r="3.5" fill="#E32636" />
+  <circle cx="304" cy="28" r="3.5" fill="#247DB8" />
+</svg>

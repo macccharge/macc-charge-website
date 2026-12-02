@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="dc30-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#323C46" />
+      <stop offset="60%" stop-color="#222931" />
+      <stop offset="100%" stop-color="#161B21" />
+    </linearGradient>
+    <filter id="dc30-shadow" x="-10%" y="-5%" width="120%" height="115%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#0B0F14" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  <ellipse cx="300" cy="650" rx="170" ry="16" fill="#000000" opacity="0.14" />
+
+  <g filter="url(#dc30-shadow)">
+    <!-- Slim Pedestal or Wall Mount -->
+    <rect x="260" y="520" width="80" height="100" fill="#151A20" stroke="#2B3542" stroke-width="1" />
+    <rect x="220" y="618" width="160" height="20" rx="5" fill="#11151A" />
+
+    <!-- Main Unit -->
+    <rect x="210" y="140" width="180" height="380" rx="16" fill="url(#dc30-body)" stroke="#3E4B59" stroke-width="1.5" />
+
+    <!-- Front Inset -->
+    <rect x="226" y="160" width="148" height="340" rx="10" fill="#101419" stroke="#222B36" stroke-width="1" />
+
+    <!-- Blue Top Accent -->
+    <rect x="240" y="172" width="120" height="4" rx="2" fill="#247DB8" />
+
+    <!-- Brand -->
+    <text x="300" y="200" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="12" fill="#FFFFFF" letter-spacing="2">MACC <tspan font-weight="500" fill="#8E9AA7">CHARGE</tspan></text>
+    <text x="300" y="215" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#247DB8" letter-spacing="1.5">SPRINT 30 // 30 kW DC</text>
+
+    <!-- Digital Screen -->
+    <rect x="238" y="230" width="124" height="74" rx="6" fill="#06090C" stroke="#1D2631" stroke-width="1.5" />
+    <g transform="translate(246, 242)">
+      <circle cx="5" cy="5" r="3" fill="#10B981" />
+      <text x="14" y="8" font-family="'JetBrains Mono', monospace" font-size="7" fill="#10B981">READY</text>
+      <text x="95" y="8" font-family="'JetBrains Mono', monospace" font-size="7" fill="#64748B">30 kW</text>
+
+      <rect x="5" y="16" width="98" height="15" rx="3" fill="#18212C" />
+      <text x="54" y="27" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="7.5" fill="#FFFFFF">CCS2 SINGLE/DUAL</text>
+
+      <text x="5" y="44" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" fill="#94A3B8">Compact Destination DC</text>
+      <text x="5" y="54" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" fill="#94A3B8">Wall / Pedestal Mount</text>
+    </g>
+
+    <!-- RFID -->
+    <rect x="255" y="320" width="90" height="22" rx="4" fill="#161B21" stroke="#27313D" stroke-width="1" />
+    <text x="300" y="334" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" fill="#64748B">TAP RFID</text>
+
+    <!-- Emergency Button -->
+    <circle cx="300" cy="365" r="10" fill="#E32636" stroke="#87131D" stroke-width="2" />
+
+    <!-- Cable Holster Right -->
+    <rect x="390" y="260" width="22" height="80" rx="4" fill="#171C22" stroke="#2B3440" stroke-width="1" />
+    <path d="M395 340 Q430 420 415 500 Q405 570 340 590" stroke="#11151A" stroke-width="13" stroke-linecap="round" fill="none" />
+  </g>
+</svg>

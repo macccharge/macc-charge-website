@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 180" width="100%" height="100%">
+  <defs>
+    <style>
+      .macc-red { fill: #E32636; }
+      .macc-charge-text-white { fill: #FFFFFF; font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif; font-weight: 800; font-size: 34px; letter-spacing: 9px; }
+    </style>
+  </defs>
+
+  <g transform="translate(10, 20)">
+    <!-- LETTER M -->
+    <polygon points="0,0 26,0 26,46 0,46" class="macc-red" />
+    <polygon points="0,50 26,50 26,96 0,96" class="macc-red" />
+    <polygon points="29,0 48,0 48,34 39,46 29,46" class="macc-red" />
+    <polygon points="52,0 71,0 71,46 61,46 52,34" class="macc-red" />
+    <polygon points="36,50 48,50 48,96 42,96" class="macc-red" />
+    <polygon points="52,50 64,50 58,96 52,96" class="macc-red" />
+    <polygon points="74,0 100,0 100,46 74,46" class="macc-red" />
+    <polygon points="74,50 100,50 100,96 74,96" class="macc-red" />
+
+    <!-- LETTER A -->
+    <polygon points="144,0 156,0 156,46 124,46" class="macc-red" />
+    <polygon points="121,50 156,50 156,96 104,96" class="macc-red" />
+    <polygon points="160,0 172,0 192,46 160,46" class="macc-red" />
+    <polygon points="160,50 195,50 212,96 160,96" class="macc-red" />
+
+    <!-- LETTER C 1 -->
+    <path d="M265,0 C240,0 222,18 222,46 L252,46 C252,32 258,26 265,26 L265,0 Z" class="macc-red" />
+    <path d="M222,50 C222,78 240,96 265,96 L265,70 C258,70 252,64 252,50 L222,50 Z" class="macc-red" />
+    <rect x="268" y="0" width="40" height="26" class="macc-red" />
+    <rect x="268" y="70" width="40" height="26" class="macc-red" />
+
+    <!-- LETTER C 2 -->
+    <path d="M361,0 C336,0 318,18 318,46 L348,46 C348,32 354,26 361,26 L361,0 Z" class="macc-red" />
+    <path d="M318,50 C318,78 336,96 361,96 L361,70 C354,70 348,64 348,50 L318,50 Z" class="macc-red" />
+    <rect x="364" y="0" width="40" height="26" class="macc-red" />
+    <rect x="364" y="70" width="40" height="26" class="macc-red" />
+
+    <!-- CHARGE IN CRISP WHITE -->
+    <text x="230" y="138" class="macc-charge-text-white">CHARGE</text>
+  </g>
+</svg>
