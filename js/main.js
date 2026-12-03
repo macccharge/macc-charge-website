@@ -69,20 +69,53 @@ document.addEventListener('DOMContentLoaded', () => {
   // 2. Mobile Drawer Toggle
   const mobileToggle = document.querySelector('.mobile-toggle');
   const mobileDrawer = document.querySelector('.mobile-nav-drawer');
+  let mobileBackdrop = null;
+
+  function closeMobileMenu() {
+    if (!mobileDrawer) return;
+    mobileDrawer.classList.remove('active');
+    if (mobileToggle) {
+      mobileToggle.classList.remove('active');
+      mobileToggle.setAttribute('aria-expanded', 'false');
+    }
+    if (mobileBackdrop) mobileBackdrop.classList.remove('active');
+    document.body.classList.remove('no-scroll');
+  }
+
   if (mobileToggle && mobileDrawer) {
-    mobileToggle.addEventListener('click', () => {
-      mobileDrawer.classList.toggle('active');
-      mobileToggle.classList.toggle('active');
-      document.body.classList.toggle('no-scroll');
+    mobileBackdrop = document.createElement('div');
+    mobileBackdrop.className = 'mobile-nav-backdrop';
+    mobileBackdrop.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(mobileBackdrop);
+
+    mobileToggle.setAttribute('aria-expanded', 'false');
+
+    mobileToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = !mobileDrawer.classList.contains('active');
+      if (willOpen) {
+        mobileDrawer.classList.add('active');
+        mobileToggle.classList.add('active');
+        mobileToggle.setAttribute('aria-expanded', 'true');
+        mobileBackdrop.classList.add('active');
+        document.body.classList.add('no-scroll');
+      } else {
+        closeMobileMenu();
+      }
     });
+
+    mobileBackdrop.addEventListener('click', closeMobileMenu);
 
     // Close when clicking mobile links
     mobileDrawer.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileDrawer.classList.remove('active');
-        mobileToggle.classList.remove('active');
-        document.body.classList.remove('no-scroll');
-      });
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Close on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileDrawer.classList.contains('active')) {
+        closeMobileMenu();
+      }
     });
   }
 
@@ -97,9 +130,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Ensure mobile drawer closes immediately if open
         if (mobileDrawer && mobileDrawer.classList.contains('active')) {
-          mobileDrawer.classList.remove('active');
-          if (mobileToggle) mobileToggle.classList.remove('active');
-          document.body.classList.remove('no-scroll');
+          closeMobileMenu();
         }
 
         const navHeight = header ? header.offsetHeight : 74;
@@ -384,7 +415,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'dc-360': {
       title: 'MACC Hyper DC Fast Charger (360 kW)',
       category: 'HIGHWAY FLAGSHIP • MAX 360 KW',
-      image: 'images/products/macc-hyper-360.jpg',
+      image: 'images/products/macc-hyper-360.jpg?v=3',
       specs: [
         { label: 'Rated Power', value: '360 kW DC' },
         { label: 'Output Range', value: '200V – 1,000V DC (250A Max)' },
@@ -401,7 +432,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'dc-240': {
       title: 'MACC Hyper DC Fast Charger (360 kW)',
       category: 'HIGHWAY FLAGSHIP • MAX 360 KW',
-      image: 'images/products/macc-hyper-360.jpg',
+      image: 'images/products/macc-hyper-360.jpg?v=3',
       specs: [
         { label: 'Rated Power', value: '360 kW DC' },
         { label: 'Output Range', value: '200V – 1,000V DC (250A Max)' },
@@ -418,7 +449,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'dc-180': {
       title: 'MACC Ultra 180 (180 kW)',
       category: 'EXPRESSWAY POWER',
-      image: 'images/products/macc-ultra-180.jpg',
+      image: 'images/products/macc-ultra-180.jpg?v=3',
       specs: [
         { label: 'Rated Power', value: '180 kW DC' },
         { label: 'Output Range', value: '200V – 1,000V DC (250A Max)' },
